@@ -1,0 +1,15 @@
+---
+layout: null
+---
+[
+{%- assign first = true -%}
+{%- for asset in site.static_files -%}
+  {%- assign parts = asset.path | split: '/' -%}
+  {%- assign extension = asset.extname | downcase -%}
+  {%- if parts.size == 4 and parts[1] == 'Destination' and extension == '.png' -%}
+    {%- unless first -%},{%- endunless -%}
+    {"destination":{{ parts[2] | jsonify }},"file":{{ asset.name | jsonify }}}
+    {%- assign first = false -%}
+  {%- endif -%}
+{%- endfor -%}
+]

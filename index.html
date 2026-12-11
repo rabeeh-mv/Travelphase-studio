@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Travelphase · Memory Studio</title>
+<link rel="stylesheet" href="styles.css"></head><body><header><b>T</b>Travelphase <small>Memory Studio</small></header><main><h1>Frame your memories.</h1><div class="grid"><div class="preview"><canvas id="art" width="900" height="1200" tabindex="0" aria-label="Photo preview. Drag a photo or use arrow keys to move the selected photo."></canvas></div><aside>
+<section class="row"><label>Destination<select id="city"></select></label><label>Frame style<select id="layout"></select></label></section>
+<section><h2>Your photos</h2><div class="row" id="slots"></div><button class="upload" id="upload">+ Add photo</button><input hidden type="file" accept="image/*" id="file"><p>Drag a photo in the preview to position it.</p>
+<label class="slider">Zoom <output id="zoomVal"></output><input type="range" id="zoom" min="100" max="350" value="100"></label><label class="slider">Rotation <output id="angleVal"></output><input type="range" id="angle" min="-180" max="180" value="0"></label><button id="reset">Reset position</button></section>
+<section><div class="row"><button class="primary" id="download">Download PNG</button><button id="share">Share</button></div><p id="msg" role="status"></p></section></aside></div></main><script src="editor.js"></script></body></html>
+
